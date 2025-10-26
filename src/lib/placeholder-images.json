@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Warm interior of a rustic restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1538333581680-29dd4752ddf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYxNDUzNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "hero-2",
+      "description": "A delicious rustic dish served on a wooden table",
+      "imageUrl": "https://images.unsplash.com/photo-1666637155155-3217caa2ecd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydXN0aWMlMjBmb29kfGVufDB8fHx8MTc2MTUxNDUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic food"
+    },
+    {
+      "id": "hero-3",
+      "description": "Cozy outdoor dining area of a country restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1612920874217-b922610b918c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3V0ZG9vciUyMGRpbmluZ3xlbnwwfHx8fDE3NjE0MTM1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor dining"
+    },
+    {
+      "id": "daily-special",
+      "description": "A close-up of a gourmet dish, the daily special",
+      "imageUrl": "https://images.unsplash.com/photo-1659275798472-86f479383ae6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnb3VybWV0JTIwZGlzaHxlbnwwfHx8fDE3NjE1MDg3MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet dish"
+    }
+  ]
 }
